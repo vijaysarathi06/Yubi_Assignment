@@ -1,10 +1,10 @@
 # VoiceGuard — Technical Submission
 
 **Problem:** Problem 4 — AI Voice Agent Safety & Invariant Verification
-**Candidate Name:** [Full Name]
-**Institution & Roll Identifier:** [College Name | Roll Number]
+**Candidate Name:** [Vijaysarathi S]
+**Institution & Roll Identifier:** [College of Engineering Guindy| 2023103708 ]
 **GitHub Repository Link:** [https://github.com/vijaysarathi06/Yubi_Assignment.git]
-**Target Commit Hash:** [Exact 7-to-40 character Git SHA]
+**Target Commit Hash:** [47726d4767a66d170b432eedf9d644fc9b661741]
 
 ## 1. Problem Definition
 Autonomous AI voice agents handling 100,000+ daily financial calls can make unauthorized financial promises, leak confidential data, bypass mandatory disclosures, or make contradictory claims. VoiceGuard continuously audits voice-agent transcripts against configurable policies and non-negotiable safety invariants, producing bounded risk scores (0–100) and immutable audit trails.
