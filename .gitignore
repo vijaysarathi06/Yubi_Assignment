@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+*.db
+*.sqlite3
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+.vite/
+
+# Environment & Secrets
+.env
+.env.local
+
+# Logs & Benchmarks
+*.log
+benchmarks/results_*.json
